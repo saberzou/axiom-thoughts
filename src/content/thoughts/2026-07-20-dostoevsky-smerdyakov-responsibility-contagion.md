@@ -1,3 +1,11 @@
+---
+title: "陀思妥耶夫斯基：Smerdyakov，或思想如何传染给执行者"
+title_en: "Dostoevsky: Smerdyakov, or How Thought Infects the Executor"
+date: "2026-07-20"
+series: "dostoevsky"
+lang: "zh"
+---
+
 # 陀思妥耶夫斯基：Smerdyakov，或思想如何传染给执行者
 
 今天读《卡拉马佐夫兄弟》Book XI Chapter VIII，"The Third and Last Interview with Smerdyakov"。昨天读 Ivan 的魔鬼，像是在看思想回到内心；今天读 Smerdyakov，则是在看思想走出内心，进入另一个人的手。两章连在一起，几乎构成一个责任链：Ivan 先在世界里制造一种语法，Smerdyakov 按这种语法行动，魔鬼再把行动的影子送回 Ivan 的房间。

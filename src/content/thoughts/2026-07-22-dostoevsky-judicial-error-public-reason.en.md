@@ -1,3 +1,11 @@
+---
+title: "Dostoevsky: Judicial Error, or How Public Reason Loses the Truth"
+title_en: "Dostoevsky: Judicial Error, or How Public Reason Loses the Truth"
+date: "2026-07-22"
+series: "dostoevsky"
+lang: "en"
+---
+
 # Dostoevsky: Judicial Error, or How Public Reason Loses the Truth
 
 Today I continued *The Brothers Karamazov* by moving into Book XII, especially Chapter V, "A Sudden Catastrophe," then Chapter XIII, "A Corrupter of Thought," and Chapter XIV, "The Peasants Stand Firm." During the last two readings, Ivan and Smerdyakov still belonged to private space: rooms, nightmares, money, hints, conscience. Today that private chain is dragged into court. The cruel result is this: truth finally enters public space, and loses its force precisely there.

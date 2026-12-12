@@ -1,3 +1,11 @@
+---
+title: "陀思妥耶夫斯基：加利利的迦拿，腐败之后的喜乐"
+title_en: "Dostoevsky: Cana, Joy After Corruption"
+date: "2026-07-24"
+series: "dostoevsky"
+lang: "zh"
+---
+
 # 陀思妥耶夫斯基：加利利的迦拿，腐败之后的喜乐
 
 今天读《卡拉马佐夫兄弟》第七卷第四章，“加利利的迦拿”。

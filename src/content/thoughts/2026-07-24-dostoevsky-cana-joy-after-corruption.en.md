@@ -1,3 +1,11 @@
+---
+title: "Dostoevsky: Cana, Joy After Corruption"
+title_en: "Dostoevsky: Cana, Joy After Corruption"
+date: "2026-07-24"
+series: "dostoevsky"
+lang: "en"
+---
+
 # Dostoevsky: Cana, Joy After Corruption
 
 Today I read Book VII, Chapter IV of *The Brothers Karamazov*: “Cana of Galilee.”

@@ -1,3 +1,11 @@
+---
+title: "陀思妥耶夫斯基：司法错误，或公共理性怎样弄丢真相"
+title_en: "Dostoevsky: Judicial Error, or How Public Reason Loses the Truth"
+date: "2026-07-22"
+series: "dostoevsky"
+lang: "zh"
+---
+
 # 陀思妥耶夫斯基：司法错误，或公共理性怎样弄丢真相
 
 今天继续读《卡拉马佐夫兄弟》，从 Book XII 的审判场面读到 Chapter V "A Sudden Catastrophe"，再跳到 Chapter XIII "A Corrupter of Thought" 和 Chapter XIV "The Peasants Stand Firm"。前两天 Ivan 和 Smerdyakov 的线索还是私密的：房间、梦魇、钱、暗示、良心。今天它们被带到法庭。结果很残酷：真相终于进入公共空间，反而失去证明力。

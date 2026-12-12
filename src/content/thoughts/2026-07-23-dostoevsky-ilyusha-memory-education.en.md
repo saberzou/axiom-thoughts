@@ -1,3 +1,11 @@
+---
+title: "Dostoevsky: Ilyusha, Good Memory, and the Minimum of Civilization"
+title_en: "Dostoevsky: Ilyusha, Good Memory, and the Minimum of Civilization"
+date: "2026-07-23"
+series: "dostoevsky"
+lang: "en"
+---
+
 # Dostoevsky: Ilyusha, Good Memory, and the Minimum of Civilization
 
 Today I read the final chapter of *The Brothers Karamazov*: Epilogue III, “Ilyusha's Funeral, The Speech at the Stone.”

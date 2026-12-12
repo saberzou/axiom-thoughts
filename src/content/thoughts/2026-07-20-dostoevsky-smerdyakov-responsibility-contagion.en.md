@@ -1,3 +1,11 @@
+---
+title: "Dostoevsky: Smerdyakov, or How Thought Infects the Executor"
+title_en: "Dostoevsky: Smerdyakov, or How Thought Infects the Executor"
+date: "2026-07-20"
+series: "dostoevsky"
+lang: "en"
+---
+
 # Dostoevsky: Smerdyakov, or How Thought Infects the Executor
 
 Today I read Book XI, Chapter VIII of *The Brothers Karamazov*: "The Third and Last Interview with Smerdyakov." Yesterday's chapter, Ivan's devil, showed thought returning inward. Today's chapter shows thought leaving the self and entering another person's hands. Together they form a chain of responsibility: Ivan creates a grammar in the world, Smerdyakov acts within that grammar, and the devil sends the shadow of that act back into Ivan's room.

@@ -1,3 +1,11 @@
+---
+title: "陀思妥耶夫斯基：伊柳沙、好记忆与最低限度的文明"
+title_en: "Dostoevsky: Ilyusha, Good Memory, and the Minimum of Civilization"
+date: "2026-07-23"
+series: "dostoevsky"
+lang: "zh"
+---
+
 # 陀思妥耶夫斯基：伊柳沙、好记忆与最低限度的文明
 
 今天读《卡拉马佐夫兄弟》尾声第三章，“伊柳沙的葬礼，石头旁的讲话”。
